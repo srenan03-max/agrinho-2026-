@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aventura Agrinho 2026</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Aventura Agrinho 2026</h1>
+</header>
+
+<main>
+
+    <div class="passo" id="passo-1">
+        <p>
+            Bem-vindo à Aventura Agrinho 2026!
+            Você deverá descobrir como o campo e a cidade trabalham juntos
+            para construir um futuro sustentável.
+        </p>
+
+        <button onclick="mostrarPasso(2)">
+            Visitar uma fazenda tecnológica
+        </button>
+
+        <button onclick="mostrarPasso(3)">
+            Conhecer a cidade sustentável
+        </button>
+    </div>
+
+    <div class="passo" id="passo-2" style="display:none;">
+        <p>
+            Você chegou a uma fazenda moderna. Drones monitoram as plantações
+            e ajudam os agricultores a produzir alimentos com mais eficiência.
+        </p>
+
+        <img src="img/fazenda.jpg"
+             alt="Fazenda tecnológica">
+
+        <button onclick="mostrarPasso(4)">
+            Conhecer o destino dos alimentos
+        </button>
+
+        <button onclick="mostrarPasso(3)">
+            Visitar a cidade
+        </button>
+    </div>
+
+    <div class="passo" id="passo-3" style="display:none;">
+        <p>
+            Na cidade sustentável, as pessoas reciclam materiais,
+            utilizam energia limpa e valorizam os produtos vindos do campo.
+        </p>
+
+        <img src="img/cidade.jpg"
+             alt="Cidade sustentável">
+
+        <button onclick="mostrarPasso(2)">
+            Visitar a fazenda
+        </button>
+
+        <button onclick="mostrarPasso(4)">
+            Descobrir a conexão campo-cidade
+        </button>
+    </div>
+
+    <div class="passo" id="passo-4" style="display:none;">
+        <p>
+            Você descobriu que campo e cidade dependem um do outro.
+            O campo produz alimentos e matérias-primas, enquanto a cidade
+            oferece tecnologia, serviços e inovação.
+        </p>
+
+        <img src="img/conexao.jpg"
+             alt="Conexão entre campo e cidade">
+
+        <p>
+            Parabéns! Você concluiu a missão do Agrinho 2026 e aprendeu
+            sobre sustentabilidade, cooperação e desenvolvimento.
+        </p>
+
+        <button onclick="reiniciar()">
+            Jogar novamente
+        </button>
+    </div>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
